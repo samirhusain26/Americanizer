@@ -2,6 +2,8 @@
 
 A tactile mobile-first PWA for converting between Metric and US Customary units. Designed to feel like a premium piece of physical hardware — massive numbers, a full-area scrub trackpad, native-keypad direct entry, pseudo-haptic audio feedback.
 
+**Live app:** [americanizer.samirhusain.info](https://americanizer.samirhusain.info) · **Project page:** [Americanizer on samirhusain.info](https://www.samirhusain.info/artifacts/americanizer)
+
 > Clean typographic aesthetic. Minimal palette (near-white canvas, pure-black ink, single blue accent). Inter variable font drives per-category weight effects.
 
 ## Stack
